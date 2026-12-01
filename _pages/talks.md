@@ -19,12 +19,12 @@ nav_order: 3
 ### Poster Sessions
 
 - **Tailoring Strictly Proper Scoring Rules for Downstream Tasks: An Application to Causal Inference**
-  - CAp 2026 — [Slides]({{ '/assets/pdf/poster_icml_26.pdf' | relative_url }})
+  - CAp 2026 — [Poster]({{ '/assets/pdf/poster_icml_26.pdf' | relative_url }})
 - **To Each Metric Its Decoding: Post-Hoc Optimal Decision Rules of Probabilistic Hierarchical Classifiers**
-  - ICML 2025, Vancouver, Canada, July 2025 — [Slides]({{ '/assets/pdf/poster_icml_final.pdf' | relative_url }})
+  - ICML 2025, Vancouver, Canada, July 2025 — [Poster]({{ '/assets/pdf/poster_icml_final.pdf' | relative_url }})
 - **To Each Metric Its Decoding: Post-Hoc Optimal Decision Rules of Probabilistic Hierarchical Classifiers**
-  - LTCI Day 2025, Télécom Paris — [Slides]({{ '/assets/pdf/poster_icml_final.pdf' | relative_url }})
+  - LTCI Day 2025, Télécom Paris — [Poster]({{ '/assets/pdf/poster_icml_final.pdf' | relative_url }})
 - **To Each Metric Its Decoding: Post-Hoc Optimal Decision Rules of Probabilistic Hierarchical Classifiers**
-  - IP Paris Summer School 2025 — [Slides]({{ '/assets/pdf/poster_icml_final.pdf' | relative_url }})
+  - IP Paris Summer School 2025 — [Poster]({{ '/assets/pdf/poster_icml_final.pdf' | relative_url }})
 - **Revisiting Hierarchical Text Classification: Inference and Metrics**
-  - CoNLL 2024, Miami, FL, USA, November 2024 — [Slides]({{ '/assets/pdf/poster_conll_.pdf' | relative_url }})
+  - CoNLL 2024, Miami, FL, USA, November 2024 — [Poster]({{ '/assets/pdf/poster_conll_.pdf' | relative_url }})
